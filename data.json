@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22 17:13",
+  "updated": "2026-12-23 05:50",
   "stocks": {
     "005930": {
       "code": "005930",
       "name": "삼성전자",
-      "price": 177600,
-      "chg": -4.31,
-      "vol": 14124846,
+      "price": 180600,
+      "chg": 0.95,
+      "vol": 12517523,
       "foreignRatio": 45.53,
       "themes": [
         "HBM반도체"
@@ -15,14 +15,14 @@
       "sumI": 8872484,
       "sumR": 10457668,
       "cmf": -0.5,
-      "vwapGap": -2.7,
+      "vwapGap": -2.0,
       "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
+      "volDiverge": true,
+      "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
-          "close": 177600,
+          "close": 178900,
           "foreign": -2427443,
           "inst": 277367,
           "retail": 1892235
@@ -74,9 +74,9 @@
     "000660": {
       "code": "000660",
       "name": "SK하이닉스",
-      "price": 1170000,
-      "chg": -6.17,
-      "vol": 1764513,
+      "price": 1180000,
+      "chg": -0.17,
+      "vol": 1265570,
       "foreignRatio": 49.02,
       "themes": [
         "HBM반도체"
@@ -85,14 +85,14 @@
       "sumI": -2921517,
       "sumR": -4544850,
       "cmf": -0.55,
-      "vwapGap": -3.0,
+      "vwapGap": -2.1,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 1170000,
+          "close": 1182000,
           "foreign": -256614,
           "inst": -47233,
           "retail": 296764
@@ -144,23 +144,23 @@
     "005935": {
       "code": "005935",
       "name": "삼성전자우",
-      "price": 154100,
-      "chg": -4.52,
-      "vol": 5889595,
+      "price": 154000,
+      "chg": -0.65,
+      "vol": 3831688,
       "foreignRatio": 74.14,
       "themes": [],
       "sumF": -5261990,
       "sumI": -1557458,
       "sumR": 6019310,
       "cmf": -0.53,
-      "vwapGap": 1.4,
+      "vwapGap": 2.0,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 154100,
+          "close": 155000,
           "foreign": -1454499,
           "inst": 14258,
           "retail": 1299117
@@ -212,23 +212,23 @@
     "402340": {
       "code": "402340",
       "name": "SK스퀘어",
-      "price": 685000,
-      "chg": -6.68,
-      "vol": 390780,
+      "price": 692000,
+      "chg": 0.14,
+      "vol": 277301,
       "foreignRatio": 45.95,
       "themes": [],
       "sumF": 20947,
       "sumI": 189628,
       "sumR": -202624,
       "cmf": 0.51,
-      "vwapGap": -6.5,
+      "vwapGap": -5.7,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 685000,
+          "close": 691000,
           "foreign": -20780,
           "inst": -43138,
           "retail": 62313
@@ -280,9 +280,9 @@
     "373220": {
       "code": "373220",
       "name": "LG에너지솔루션",
-      "price": 347000,
-      "chg": -1.42,
-      "vol": 144625,
+      "price": 351000,
+      "chg": 0.14,
+      "vol": 160119,
       "foreignRatio": 5.45,
       "themes": [
         "2차전지"
@@ -291,14 +291,14 @@
       "sumI": 1834402,
       "sumR": -270394,
       "cmf": 0.86,
-      "vwapGap": 4.8,
+      "vwapGap": 5.8,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 347000,
+          "close": 350500,
           "foreign": 13275,
           "inst": -3264,
           "retail": -9160
@@ -347,94 +347,26 @@
         }
       ]
     },
-    "009150": {
-      "code": "009150",
-      "name": "삼성전기",
-      "price": 931000,
-      "chg": -6.9,
-      "vol": 365673,
-      "foreignRatio": 35.21,
-      "themes": [],
-      "sumF": 212773,
-      "sumI": 391712,
-      "sumR": -588188,
-      "cmf": 0.51,
-      "vwapGap": -0.1,
-      "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 931000,
-          "foreign": -81193,
-          "inst": -34698,
-          "retail": 113305
-        },
-        {
-          "date": "20261221",
-          "close": 1000000,
-          "foreign": 25719,
-          "inst": 46305,
-          "retail": -70858
-        },
-        {
-          "date": "20261218",
-          "close": 977000,
-          "foreign": -6217,
-          "inst": 47173,
-          "retail": -37883
-        },
-        {
-          "date": "20261217",
-          "close": 976000,
-          "foreign": 47871,
-          "inst": 33881,
-          "retail": -82703
-        },
-        {
-          "date": "20261216",
-          "close": 946000,
-          "foreign": 40644,
-          "inst": 83315,
-          "retail": -125498
-        },
-        {
-          "date": "20261215",
-          "close": 909000,
-          "foreign": -62216,
-          "inst": 37059,
-          "retail": 27794
-        },
-        {
-          "date": "20261214",
-          "close": 914000,
-          "foreign": 50105,
-          "inst": 199,
-          "retail": -48767
-        }
-      ]
-    },
     "207940": {
       "code": "207940",
       "name": "삼성바이오로직스",
-      "price": 1410000,
-      "chg": 3.3,
-      "vol": 58667,
+      "price": 1442000,
+      "chg": 2.63,
+      "vol": 43775,
       "foreignRatio": 12.45,
       "themes": [],
       "sumF": 14336,
       "sumI": 4834,
       "sumR": -21230,
       "cmf": 0.47,
-      "vwapGap": 2.3,
+      "vwapGap": 2.0,
       "adTrend": "up",
       "volDiverge": false,
       "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 1410000,
+          "close": 1405000,
           "foreign": 7441,
           "inst": 4489,
           "retail": -11734
@@ -483,26 +415,94 @@
         }
       ]
     },
+    "009150": {
+      "code": "009150",
+      "name": "삼성전기",
+      "price": 928000,
+      "chg": -1.59,
+      "vol": 390522,
+      "foreignRatio": 35.21,
+      "themes": [],
+      "sumF": 212773,
+      "sumI": 391712,
+      "sumR": -588188,
+      "cmf": 0.51,
+      "vwapGap": 1.2,
+      "adTrend": "flat",
+      "volDiverge": true,
+      "scenario": "stealth",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 943000,
+          "foreign": -81193,
+          "inst": -34698,
+          "retail": 113305
+        },
+        {
+          "date": "20261221",
+          "close": 1000000,
+          "foreign": 25719,
+          "inst": 46305,
+          "retail": -70858
+        },
+        {
+          "date": "20261218",
+          "close": 977000,
+          "foreign": -6217,
+          "inst": 47173,
+          "retail": -37883
+        },
+        {
+          "date": "20261217",
+          "close": 976000,
+          "foreign": 47871,
+          "inst": 33881,
+          "retail": -82703
+        },
+        {
+          "date": "20261216",
+          "close": 946000,
+          "foreign": 40644,
+          "inst": 83315,
+          "retail": -125498
+        },
+        {
+          "date": "20261215",
+          "close": 909000,
+          "foreign": -62216,
+          "inst": 37059,
+          "retail": 27794
+        },
+        {
+          "date": "20261214",
+          "close": 914000,
+          "foreign": 50105,
+          "inst": 199,
+          "retail": -48767
+        }
+      ]
+    },
     "005380": {
       "code": "005380",
       "name": "현대차",
-      "price": 312000,
-      "chg": -0.64,
-      "vol": 1536074,
+      "price": 316500,
+      "chg": 0.16,
+      "vol": 820266,
       "foreignRatio": 23.71,
       "themes": [],
       "sumF": -146990,
       "sumI": 476397,
       "sumR": -279779,
       "cmf": 0.54,
-      "vwapGap": 13.2,
+      "vwapGap": 14.5,
       "adTrend": "up",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 312000,
+          "close": 316000,
           "foreign": -148568,
           "inst": 149708,
           "retail": 5333
@@ -554,9 +554,9 @@
     "032830": {
       "code": "032830",
       "name": "삼성생명",
-      "price": 277000,
-      "chg": -2.46,
-      "vol": 180149,
+      "price": 279000,
+      "chg": 0.72,
+      "vol": 207814,
       "foreignRatio": 22.25,
       "themes": [],
       "sumF": -597762,
@@ -565,8 +565,8 @@
       "cmf": -0.47,
       "vwapGap": 5.6,
       "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
+      "volDiverge": true,
+      "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
@@ -622,23 +622,23 @@
     "028260": {
       "code": "028260",
       "name": "삼성물산",
-      "price": 311000,
-      "chg": -1.58,
-      "vol": 191533,
+      "price": 318000,
+      "chg": 1.44,
+      "vol": 225945,
       "foreignRatio": 29.86,
       "themes": [],
       "sumF": -526348,
       "sumI": 623269,
       "sumR": -99898,
       "cmf": 0.49,
-      "vwapGap": 7.5,
+      "vwapGap": 8.4,
       "adTrend": "up",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 311000,
+          "close": 313500,
           "foreign": -82475,
           "inst": 87800,
           "retail": -5063
@@ -690,23 +690,23 @@
     "105560": {
       "code": "105560",
       "name": "KB금융",
-      "price": 140400,
-      "chg": 0.14,
-      "vol": 572459,
+      "price": 142800,
+      "chg": 1.93,
+      "vol": 373659,
       "foreignRatio": 78.21,
       "themes": [],
       "sumF": 390406,
       "sumI": -1111295,
       "sumR": 713939,
       "cmf": -0.5,
-      "vwapGap": -3.4,
+      "vwapGap": -3.6,
       "adTrend": "down",
       "volDiverge": true,
       "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
-          "close": 140400,
+          "close": 140100,
           "foreign": 102455,
           "inst": -61683,
           "retail": -39943
@@ -758,9 +758,9 @@
     "068270": {
       "code": "068270",
       "name": "셀트리온",
-      "price": 213500,
-      "chg": 2.89,
-      "vol": 431976,
+      "price": 216000,
+      "chg": 1.17,
+      "vol": 258836,
       "foreignRatio": 26.38,
       "themes": [],
       "sumF": 1409370,
@@ -826,23 +826,23 @@
     "000270": {
       "code": "000270",
       "name": "기아",
-      "price": 105700,
-      "chg": 2.42,
-      "vol": 1154977,
+      "price": 110200,
+      "chg": 2.99,
+      "vol": 736583,
       "foreignRatio": 38.53,
       "themes": [],
       "sumF": -507265,
       "sumI": 1218833,
       "sumR": -702017,
       "cmf": 0.5,
-      "vwapGap": 7.5,
+      "vwapGap": 8.8,
       "adTrend": "flat",
       "volDiverge": false,
       "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 105700,
+          "close": 107000,
           "foreign": -174704,
           "inst": 346948,
           "retail": -165708
@@ -894,23 +894,23 @@
     "012330": {
       "code": "012330",
       "name": "현대모비스",
-      "price": 443500,
-      "chg": -0.78,
-      "vol": 428408,
+      "price": 446500,
+      "chg": -0.89,
+      "vol": 309807,
       "foreignRatio": 36.29,
       "themes": [],
       "sumF": -606249,
       "sumI": 846396,
       "sumR": -240676,
       "cmf": 0.5,
-      "vwapGap": 19.4,
+      "vwapGap": 21.2,
       "adTrend": "up",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 443500,
+          "close": 450500,
           "foreign": 2078,
           "inst": 67769,
           "retail": -68416
@@ -962,23 +962,23 @@
     "055550": {
       "code": "055550",
       "name": "신한지주",
-      "price": 83800,
-      "chg": 0.24,
-      "vol": 428484,
+      "price": 85700,
+      "chg": 2.15,
+      "vol": 455738,
       "foreignRatio": 61.25,
       "themes": [],
       "sumF": -2269555,
       "sumI": 1666216,
       "sumR": 589588,
       "cmf": -0.51,
-      "vwapGap": -2.5,
+      "vwapGap": -2.4,
       "adTrend": "down",
       "volDiverge": true,
       "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
-          "close": 83800,
+          "close": 83900,
           "foreign": 50447,
           "inst": 298,
           "retail": -48891
@@ -1030,23 +1030,23 @@
     "034730": {
       "code": "034730",
       "name": "SK",
-      "price": 524000,
-      "chg": -5.07,
-      "vol": 177073,
+      "price": 535000,
+      "chg": 1.71,
+      "vol": 79440,
       "foreignRatio": 29.79,
       "themes": [],
       "sumF": -309448,
       "sumI": 548830,
       "sumR": -211592,
       "cmf": 0.53,
-      "vwapGap": -3.7,
+      "vwapGap": -3.4,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 524000,
+          "close": 526000,
           "foreign": -25825,
           "inst": 28708,
           "retail": -3679
@@ -1098,9 +1098,9 @@
     "012450": {
       "code": "012450",
       "name": "한화에어로스페이스",
-      "price": 726000,
-      "chg": 3.86,
-      "vol": 140924,
+      "price": 749000,
+      "chg": 3.17,
+      "vol": 113510,
       "foreignRatio": 45.11,
       "themes": [
         "방산"
@@ -1165,94 +1165,26 @@
         }
       ]
     },
-    "006400": {
-      "code": "006400",
-      "name": "삼성SDI",
-      "price": 438000,
-      "chg": -6.81,
-      "vol": 642758,
-      "foreignRatio": 25.57,
-      "themes": [],
-      "sumF": 324709,
-      "sumI": -577855,
-      "sumR": 233092,
-      "cmf": -0.52,
-      "vwapGap": -5.1,
-      "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 438000,
-          "foreign": -99121,
-          "inst": -242037,
-          "retail": 336965
-        },
-        {
-          "date": "20261221",
-          "close": 470000,
-          "foreign": -4893,
-          "inst": -78435,
-          "retail": 79218
-        },
-        {
-          "date": "20261218",
-          "close": 470000,
-          "foreign": 2982,
-          "inst": -41959,
-          "retail": 39327
-        },
-        {
-          "date": "20261217",
-          "close": 474500,
-          "foreign": -25094,
-          "inst": -67856,
-          "retail": 88324
-        },
-        {
-          "date": "20261216",
-          "close": 485500,
-          "foreign": 44113,
-          "inst": -10672,
-          "retail": -35166
-        },
-        {
-          "date": "20261215",
-          "close": 477000,
-          "foreign": -143508,
-          "inst": 5040,
-          "retail": 136007
-        },
-        {
-          "date": "20261214",
-          "close": 484500,
-          "foreign": 80357,
-          "inst": 71661,
-          "retail": -152423
-        }
-      ]
-    },
     "034020": {
       "code": "034020",
       "name": "두산에너빌리티",
-      "price": 52100,
-      "chg": 0.39,
-      "vol": 2053965,
+      "price": 56200,
+      "chg": 8.29,
+      "vol": 5381130,
       "foreignRatio": 21.75,
       "themes": [],
       "sumF": -1647607,
       "sumI": 563807,
       "sumR": 1106743,
       "cmf": -0.49,
-      "vwapGap": 7.7,
+      "vwapGap": 7.3,
       "adTrend": "down",
       "volDiverge": true,
       "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
-          "close": 52100,
+          "close": 51900,
           "foreign": -117904,
           "inst": 16440,
           "retail": 84620
@@ -1301,26 +1233,94 @@
         }
       ]
     },
-    "086790": {
-      "code": "086790",
-      "name": "KOSPI200",
-      "price": 110600,
-      "chg": -0.18,
-      "vol": 355198,
-      "foreignRatio": 68.81,
+    "006400": {
+      "code": "006400",
+      "name": "삼성SDI",
+      "price": 432500,
+      "chg": -1.93,
+      "vol": 381787,
+      "foreignRatio": 25.57,
       "themes": [],
-      "sumF": 352830,
-      "sumI": -1017491,
-      "sumR": 655699,
-      "cmf": -0.5,
-      "vwapGap": -5.7,
+      "sumF": 324709,
+      "sumI": -577855,
+      "sumR": 233092,
+      "cmf": -0.52,
+      "vwapGap": -4.5,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 110600,
+          "close": 441000,
+          "foreign": -99121,
+          "inst": -242037,
+          "retail": 336965
+        },
+        {
+          "date": "20261221",
+          "close": 470000,
+          "foreign": -4893,
+          "inst": -78435,
+          "retail": 79218
+        },
+        {
+          "date": "20261218",
+          "close": 470000,
+          "foreign": 2982,
+          "inst": -41959,
+          "retail": 39327
+        },
+        {
+          "date": "20261217",
+          "close": 474500,
+          "foreign": -25094,
+          "inst": -67856,
+          "retail": 88324
+        },
+        {
+          "date": "20261216",
+          "close": 485500,
+          "foreign": 44113,
+          "inst": -10672,
+          "retail": -35166
+        },
+        {
+          "date": "20261215",
+          "close": 477000,
+          "foreign": -143508,
+          "inst": 5040,
+          "retail": 136007
+        },
+        {
+          "date": "20261214",
+          "close": 484500,
+          "foreign": 80357,
+          "inst": 71661,
+          "retail": -152423
+        }
+      ]
+    },
+    "086790": {
+      "code": "086790",
+      "name": "KOSPI200",
+      "price": 113000,
+      "chg": 1.8,
+      "vol": 231550,
+      "foreignRatio": 68.81,
+      "themes": [],
+      "sumF": 352830,
+      "sumI": -1017491,
+      "sumR": 655699,
+      "cmf": -0.5,
+      "vwapGap": -5.4,
+      "adTrend": "down",
+      "volDiverge": true,
+      "scenario": "distribute",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 111000,
           "foreign": 46412,
           "inst": -28042,
           "retail": -17803
@@ -1372,9 +1372,9 @@
     "329180": {
       "code": "329180",
       "name": "HD현대중공업",
-      "price": 279000,
-      "chg": 1.09,
-      "vol": 197503,
+      "price": 283000,
+      "chg": 1.07,
+      "vol": 135829,
       "foreignRatio": 13.3,
       "themes": [
         "조선"
@@ -1383,14 +1383,14 @@
       "sumI": 110978,
       "sumR": 78625,
       "cmf": -0.54,
-      "vwapGap": 6.8,
+      "vwapGap": 7.2,
       "adTrend": "down",
       "volDiverge": true,
       "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
-          "close": 279000,
+          "close": 280000,
           "foreign": -24481,
           "inst": 33704,
           "retail": -10974
@@ -1442,23 +1442,23 @@
     "066570": {
       "code": "066570",
       "name": "LG전자",
-      "price": 166100,
-      "chg": -1.48,
-      "vol": 519000,
+      "price": 168900,
+      "chg": 0.78,
+      "vol": 356320,
       "foreignRatio": 29.27,
       "themes": [],
       "sumF": -233220,
       "sumI": 875287,
       "sumR": -623128,
       "cmf": 0.51,
-      "vwapGap": 8.7,
+      "vwapGap": 9.7,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 166100,
+          "close": 167600,
           "foreign": -16538,
           "inst": 31455,
           "retail": -15092
@@ -1510,9 +1510,9 @@
     "000810": {
       "code": "000810",
       "name": "KOSPI200",
-      "price": 583000,
-      "chg": -0.68,
-      "vol": 64638,
+      "price": 598000,
+      "chg": 2.57,
+      "vol": 49625,
       "foreignRatio": 57.36,
       "themes": [],
       "sumF": 283504,
@@ -1521,8 +1521,8 @@
       "cmf": 0.52,
       "vwapGap": 5.5,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
@@ -1578,23 +1578,23 @@
     "035420": {
       "code": "035420",
       "name": "NAVER",
-      "price": 154900,
-      "chg": -1.09,
-      "vol": 444753,
+      "price": 156800,
+      "chg": 0.64,
+      "vol": 365531,
       "foreignRatio": 34.83,
       "themes": [],
       "sumF": 260368,
       "sumI": -728354,
       "sumR": 499664,
       "cmf": -0.48,
-      "vwapGap": -3.1,
+      "vwapGap": -2.5,
       "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
+      "volDiverge": true,
+      "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
-          "close": 154900,
+          "close": 155800,
           "foreign": 22942,
           "inst": 13655,
           "retail": -35519
@@ -1646,9 +1646,9 @@
     "010120": {
       "code": "010120",
       "name": "LS ELECTRIC",
-      "price": 151400,
-      "chg": -3.38,
-      "vol": 334688,
+      "price": 156400,
+      "chg": 1.56,
+      "vol": 335821,
       "foreignRatio": 18.54,
       "themes": [
         "전력설비"
@@ -1657,14 +1657,14 @@
       "sumI": 543341,
       "sumR": -654729,
       "cmf": 0.5,
-      "vwapGap": 4.1,
+      "vwapGap": 5.8,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 151400,
+          "close": 154000,
           "foreign": 23160,
           "inst": -18361,
           "retail": -5240
@@ -1713,80 +1713,12 @@
         }
       ]
     },
-    "018260": {
-      "code": "018260",
-      "name": "KOSPI200",
-      "price": 289500,
-      "chg": -0.17,
-      "vol": 456084,
-      "foreignRatio": 18.64,
-      "themes": [],
-      "sumF": 36847,
-      "sumI": 1074364,
-      "sumR": -1173782,
-      "cmf": 0.49,
-      "vwapGap": 14.1,
-      "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 289500,
-          "foreign": 22355,
-          "inst": 5236,
-          "retail": -35583
-        },
-        {
-          "date": "20261221",
-          "close": 290000,
-          "foreign": 24555,
-          "inst": 19862,
-          "retail": -47358
-        },
-        {
-          "date": "20261218",
-          "close": 284500,
-          "foreign": -10491,
-          "inst": 319,
-          "retail": 5479
-        },
-        {
-          "date": "20261217",
-          "close": 291500,
-          "foreign": 78411,
-          "inst": 32271,
-          "retail": -118965
-        },
-        {
-          "date": "20261216",
-          "close": 272500,
-          "foreign": -20416,
-          "inst": 52546,
-          "retail": -35310
-        },
-        {
-          "date": "20261215",
-          "close": 286500,
-          "foreign": -96810,
-          "inst": 127267,
-          "retail": -28845
-        },
-        {
-          "date": "20261214",
-          "close": 278000,
-          "foreign": -15937,
-          "inst": -11621,
-          "retail": 18416
-        }
-      ]
-    },
     "011200": {
       "code": "011200",
       "name": "KOSPI200",
-      "price": 23650,
-      "chg": 1.5,
-      "vol": 504628,
+      "price": 24050,
+      "chg": 1.69,
+      "vol": 639308,
       "foreignRatio": 10.27,
       "themes": [],
       "sumF": 4065845,
@@ -1849,164 +1781,26 @@
         }
       ]
     },
-    "005490": {
-      "code": "005490",
-      "name": "POSCO홀딩스",
-      "price": 273000,
-      "chg": -0.18,
-      "vol": 142723,
-      "foreignRatio": 30.96,
-      "themes": [
-        "2차전지"
-      ],
-      "sumF": -395795,
-      "sumI": -83222,
-      "sumR": -269362,
-      "cmf": -0.64,
-      "vwapGap": 1.3,
-      "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 273000,
-          "foreign": -7620,
-          "inst": -27354,
-          "retail": -18078
-        },
-        {
-          "date": "20261221",
-          "close": 273500,
-          "foreign": -30682,
-          "inst": -24353,
-          "retail": 5039
-        },
-        {
-          "date": "20261218",
-          "close": 274000,
-          "foreign": -29588,
-          "inst": 13892,
-          "retail": -32595
-        },
-        {
-          "date": "20261217",
-          "close": 270000,
-          "foreign": -23025,
-          "inst": -41526,
-          "retail": 14466
-        },
-        {
-          "date": "20261216",
-          "close": 273000,
-          "foreign": -30156,
-          "inst": -28274,
-          "retail": 8314
-        },
-        {
-          "date": "20261215",
-          "close": 274500,
-          "foreign": -82210,
-          "inst": 29312,
-          "retail": 3301
-        },
-        {
-          "date": "20261214",
-          "close": 277500,
-          "foreign": -79990,
-          "inst": 5236,
-          "retail": 24087
-        }
-      ]
-    },
-    "316140": {
-      "code": "316140",
-      "name": "KOSPI200",
-      "price": 29350,
-      "chg": 0.0,
-      "vol": 740571,
-      "foreignRatio": 50.48,
-      "themes": [],
-      "sumF": 160349,
-      "sumI": -2912230,
-      "sumR": 2113792,
-      "cmf": -0.57,
-      "vwapGap": -4.9,
-      "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "neutral",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 29350,
-          "foreign": 164428,
-          "inst": -103803,
-          "retail": -65063
-        },
-        {
-          "date": "20261221",
-          "close": 29350,
-          "foreign": -98454,
-          "inst": -487673,
-          "retail": -4421
-        },
-        {
-          "date": "20261218",
-          "close": 28950,
-          "foreign": 85343,
-          "inst": -122072,
-          "retail": 35782
-        },
-        {
-          "date": "20261217",
-          "close": 28850,
-          "foreign": 117961,
-          "inst": -188423,
-          "retail": 72448
-        },
-        {
-          "date": "20261216",
-          "close": 28900,
-          "foreign": -49918,
-          "inst": 63434,
-          "retail": -20728
-        },
-        {
-          "date": "20261215",
-          "close": 28450,
-          "foreign": -565509,
-          "inst": -895322,
-          "retail": 1429688
-        },
-        {
-          "date": "20261214",
-          "close": 30450,
-          "foreign": -193710,
-          "inst": -261390,
-          "retail": 449999
-        }
-      ]
-    },
     "138040": {
       "code": "138040",
       "name": "KOSPI200",
-      "price": 129000,
-      "chg": 0.0,
-      "vol": 92208,
+      "price": 135000,
+      "chg": 4.25,
+      "vol": 180608,
       "foreignRatio": 14.58,
       "themes": [],
       "sumF": 382711,
       "sumI": -180658,
       "sumR": -169939,
       "cmf": 0.54,
-      "vwapGap": 1.5,
+      "vwapGap": 1.9,
       "adTrend": "flat",
-      "volDiverge": true,
+      "volDiverge": false,
       "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 129000,
+          "close": 129500,
           "foreign": 3002,
           "inst": 7702,
           "retail": -8475
@@ -2055,26 +1849,232 @@
         }
       ]
     },
-    "196170": {
-      "code": "196170",
-      "name": "알테오젠",
-      "price": 180100,
-      "chg": -1.21,
-      "vol": 240705,
-      "foreignRatio": 16.99,
+    "010130": {
+      "code": "010130",
+      "name": "KOSPI200",
+      "price": 1074000,
+      "chg": 9.59,
+      "vol": 46497,
+      "foreignRatio": 27.22,
       "themes": [],
-      "sumF": 678290,
-      "sumI": -35039,
-      "sumR": -615073,
-      "cmf": 0.51,
-      "vwapGap": -0.8,
+      "sumF": -44578,
+      "sumI": 84822,
+      "sumR": -39452,
+      "cmf": 0.5,
+      "vwapGap": 6.7,
+      "adTrend": "flat",
+      "volDiverge": false,
+      "scenario": "accumulate",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 980000,
+          "foreign": 1882,
+          "inst": 439,
+          "retail": -2416
+        },
+        {
+          "date": "20261221",
+          "close": 976000,
+          "foreign": -1777,
+          "inst": 738,
+          "retail": 1131
+        },
+        {
+          "date": "20261218",
+          "close": 977000,
+          "foreign": -1922,
+          "inst": 1897,
+          "retail": 170
+        },
+        {
+          "date": "20261217",
+          "close": 974000,
+          "foreign": -4194,
+          "inst": 4380,
+          "retail": -270
+        },
+        {
+          "date": "20261216",
+          "close": 966000,
+          "foreign": -2650,
+          "inst": 2524,
+          "retail": -123
+        },
+        {
+          "date": "20261215",
+          "close": 984000,
+          "foreign": -5602,
+          "inst": 6362,
+          "retail": -636
+        },
+        {
+          "date": "20261214",
+          "close": 967000,
+          "foreign": -3308,
+          "inst": 4755,
+          "retail": -1413
+        }
+      ]
+    },
+    "018260": {
+      "code": "018260",
+      "name": "KOSPI200",
+      "price": 289500,
+      "chg": -1.19,
+      "vol": 329072,
+      "foreignRatio": 18.64,
+      "themes": [],
+      "sumF": 36847,
+      "sumI": 1074364,
+      "sumR": -1173782,
+      "cmf": 0.49,
+      "vwapGap": 15.4,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 180100,
+          "close": 293000,
+          "foreign": 22355,
+          "inst": 5236,
+          "retail": -35583
+        },
+        {
+          "date": "20261221",
+          "close": 290000,
+          "foreign": 24555,
+          "inst": 19862,
+          "retail": -47358
+        },
+        {
+          "date": "20261218",
+          "close": 284500,
+          "foreign": -10491,
+          "inst": 319,
+          "retail": 5479
+        },
+        {
+          "date": "20261217",
+          "close": 291500,
+          "foreign": 78411,
+          "inst": 32271,
+          "retail": -118965
+        },
+        {
+          "date": "20261216",
+          "close": 272500,
+          "foreign": -20416,
+          "inst": 52546,
+          "retail": -35310
+        },
+        {
+          "date": "20261215",
+          "close": 286500,
+          "foreign": -96810,
+          "inst": 127267,
+          "retail": -28845
+        },
+        {
+          "date": "20261214",
+          "close": 278000,
+          "foreign": -15937,
+          "inst": -11621,
+          "retail": 18416
+        }
+      ]
+    },
+    "005490": {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "price": 279500,
+      "chg": 2.19,
+      "vol": 164330,
+      "foreignRatio": 30.96,
+      "themes": [
+        "2차전지"
+      ],
+      "sumF": -395795,
+      "sumI": -83222,
+      "sumR": -269362,
+      "cmf": -0.64,
+      "vwapGap": 1.5,
+      "adTrend": "down",
+      "volDiverge": true,
+      "scenario": "distribute",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 273500,
+          "foreign": -7620,
+          "inst": -27354,
+          "retail": -18078
+        },
+        {
+          "date": "20261221",
+          "close": 273500,
+          "foreign": -30682,
+          "inst": -24353,
+          "retail": 5039
+        },
+        {
+          "date": "20261218",
+          "close": 274000,
+          "foreign": -29588,
+          "inst": 13892,
+          "retail": -32595
+        },
+        {
+          "date": "20261217",
+          "close": 270000,
+          "foreign": -23025,
+          "inst": -41526,
+          "retail": 14466
+        },
+        {
+          "date": "20261216",
+          "close": 273000,
+          "foreign": -30156,
+          "inst": -28274,
+          "retail": 8314
+        },
+        {
+          "date": "20261215",
+          "close": 274500,
+          "foreign": -82210,
+          "inst": 29312,
+          "retail": 3301
+        },
+        {
+          "date": "20261214",
+          "close": 277500,
+          "foreign": -79990,
+          "inst": 5236,
+          "retail": 24087
+        }
+      ]
+    },
+    "196170": {
+      "code": "196170",
+      "name": "알테오젠",
+      "price": 181000,
+      "chg": 0.28,
+      "vol": 196186,
+      "foreignRatio": 16.99,
+      "themes": [],
+      "sumF": 678290,
+      "sumI": -35039,
+      "sumR": -615073,
+      "cmf": 0.51,
+      "vwapGap": -0.6,
+      "adTrend": "flat",
+      "volDiverge": false,
+      "scenario": "accumulate",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 180500,
           "foreign": 12584,
           "inst": 16219,
           "retail": -28706
@@ -2126,9 +2126,9 @@
     "247540": {
       "code": "247540",
       "name": "에코프로비엠",
-      "price": 95700,
-      "chg": -4.3,
-      "vol": 229411,
+      "price": 96400,
+      "chg": 0.1,
+      "vol": 144780,
       "foreignRatio": 14.38,
       "themes": [
         "2차전지"
@@ -2137,14 +2137,14 @@
       "sumI": 73852,
       "sumR": -154966,
       "cmf": 0.5,
-      "vwapGap": 1.7,
+      "vwapGap": 2.3,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 95700,
+          "close": 96300,
           "foreign": 2558,
           "inst": -46756,
           "retail": 44278
@@ -2196,9 +2196,9 @@
     "277810": {
       "code": "277810",
       "name": "레인보우로보틱스",
-      "price": 518000,
-      "chg": -5.47,
-      "vol": 143856,
+      "price": 523000,
+      "chg": 0.19,
+      "vol": 65628,
       "foreignRatio": 5.52,
       "themes": [
         "로봇"
@@ -2207,14 +2207,14 @@
       "sumI": -89874,
       "sumR": 35901,
       "cmf": -0.43,
-      "vwapGap": -4.4,
+      "vwapGap": -3.7,
       "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
+      "volDiverge": true,
+      "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
-          "close": 518000,
+          "close": 522000,
           "foreign": 7577,
           "inst": -35017,
           "retail": 27555
@@ -2266,23 +2266,23 @@
     "086520": {
       "code": "086520",
       "name": "에코프로",
-      "price": 71300,
-      "chg": -1.38,
-      "vol": 499705,
+      "price": 70400,
+      "chg": -1.54,
+      "vol": 303655,
       "foreignRatio": 17.7,
       "themes": [],
       "sumF": 69927,
       "sumI": -149728,
       "sumR": 87808,
       "cmf": -0.48,
-      "vwapGap": -0.8,
+      "vwapGap": -0.5,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 71300,
+          "close": 71500,
           "foreign": 177052,
           "inst": -114888,
           "retail": -62976
@@ -2334,23 +2334,23 @@
     "036930": {
       "code": "036930",
       "name": "주성엔지니어링",
-      "price": 142900,
-      "chg": -8.86,
-      "vol": 1180965,
+      "price": 140750,
+      "chg": -1.92,
+      "vol": 700122,
       "foreignRatio": 7.4,
       "themes": [],
       "sumF": 140106,
       "sumI": -123763,
       "sumR": 13081,
       "cmf": 0.56,
-      "vwapGap": -5.7,
+      "vwapGap": -5.3,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 142900,
+          "close": 143500,
           "foreign": -200554,
           "inst": -144646,
           "retail": 349791
@@ -2402,23 +2402,23 @@
     "000250": {
       "code": "000250",
       "name": "삼천당제약",
-      "price": 190700,
-      "chg": -5.83,
-      "vol": 92123,
+      "price": 187100,
+      "chg": -1.73,
+      "vol": 54290,
       "foreignRatio": 2.79,
       "themes": [],
       "sumF": 70385,
       "sumI": 19331,
       "sumR": -81695,
       "cmf": 0.52,
-      "vwapGap": 0.3,
+      "vwapGap": 0.2,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 190700,
+          "close": 190400,
           "foreign": -17410,
           "inst": -10214,
           "retail": 27594
@@ -2467,94 +2467,26 @@
         }
       ]
     },
-    "310210": {
-      "code": "310210",
-      "name": "보로노이",
-      "price": 222000,
-      "chg": 4.47,
-      "vol": 121431,
-      "foreignRatio": 2.72,
-      "themes": [],
-      "sumF": -367161,
-      "sumI": 393709,
-      "sumR": -15717,
-      "cmf": 0.63,
-      "vwapGap": 29.8,
-      "adTrend": "up",
-      "volDiverge": false,
-      "scenario": "accumulate",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 222000,
-          "foreign": -10452,
-          "inst": 27063,
-          "retail": -15778
-        },
-        {
-          "date": "20261221",
-          "close": 212500,
-          "foreign": -11293,
-          "inst": 31391,
-          "retail": -16617
-        },
-        {
-          "date": "20261218",
-          "close": 208500,
-          "foreign": -16382,
-          "inst": 52201,
-          "retail": -36060
-        },
-        {
-          "date": "20261217",
-          "close": 201000,
-          "foreign": 22570,
-          "inst": 14964,
-          "retail": -37500
-        },
-        {
-          "date": "20261216",
-          "close": 185800,
-          "foreign": -9573,
-          "inst": -5505,
-          "retail": 11991
-        },
-        {
-          "date": "20261215",
-          "close": 189100,
-          "foreign": -21793,
-          "inst": 20160,
-          "retail": -1086
-        },
-        {
-          "date": "20261214",
-          "close": 189000,
-          "foreign": -18268,
-          "inst": 36629,
-          "retail": -18583
-        }
-      ]
-    },
     "222800": {
       "code": "222800",
       "name": "심텍",
-      "price": 103500,
-      "chg": -7.09,
-      "vol": 392232,
+      "price": 101100,
+      "chg": -3.62,
+      "vol": 449447,
       "foreignRatio": 9.78,
       "themes": [],
       "sumF": 793211,
       "sumI": -428418,
       "sumR": -354277,
       "cmf": 0.51,
-      "vwapGap": -3.6,
+      "vwapGap": -2.3,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 103500,
+          "close": 104900,
           "foreign": -11382,
           "inst": -22093,
           "retail": 34045
@@ -2606,23 +2538,23 @@
     "058470": {
       "code": "058470",
       "name": "리노공업",
-      "price": 52600,
-      "chg": -4.88,
-      "vol": 250264,
+      "price": 52700,
+      "chg": -0.57,
+      "vol": 167882,
       "foreignRatio": 25.38,
       "themes": [],
       "sumF": -178546,
       "sumI": 642629,
       "sumR": -440017,
       "cmf": 0.51,
-      "vwapGap": -0.0,
+      "vwapGap": 0.7,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 52600,
+          "close": 53000,
           "foreign": 31983,
           "inst": -73817,
           "retail": 41182
@@ -2671,26 +2603,94 @@
         }
       ]
     },
+    "310210": {
+      "code": "310210",
+      "name": "보로노이",
+      "price": 212500,
+      "chg": -2.97,
+      "vol": 116050,
+      "foreignRatio": 2.72,
+      "themes": [],
+      "sumF": -367161,
+      "sumI": 393709,
+      "sumR": -15717,
+      "cmf": 0.63,
+      "vwapGap": 28.2,
+      "adTrend": "up",
+      "volDiverge": true,
+      "scenario": "stealth",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 219000,
+          "foreign": -10452,
+          "inst": 27063,
+          "retail": -15778
+        },
+        {
+          "date": "20261221",
+          "close": 212500,
+          "foreign": -11293,
+          "inst": 31391,
+          "retail": -16617
+        },
+        {
+          "date": "20261218",
+          "close": 208500,
+          "foreign": -16382,
+          "inst": 52201,
+          "retail": -36060
+        },
+        {
+          "date": "20261217",
+          "close": 201000,
+          "foreign": 22570,
+          "inst": 14964,
+          "retail": -37500
+        },
+        {
+          "date": "20261216",
+          "close": 185800,
+          "foreign": -9573,
+          "inst": -5505,
+          "retail": 11991
+        },
+        {
+          "date": "20261215",
+          "close": 189100,
+          "foreign": -21793,
+          "inst": 20160,
+          "retail": -1086
+        },
+        {
+          "date": "20261214",
+          "close": 189000,
+          "foreign": -18268,
+          "inst": 36629,
+          "retail": -18583
+        }
+      ]
+    },
     "053800": {
       "code": "053800",
       "name": "KSQ150",
-      "price": 351500,
-      "chg": 6.52,
-      "vol": 723732,
+      "price": 348500,
+      "chg": 1.75,
+      "vol": 605418,
       "foreignRatio": 28.67,
       "themes": [],
       "sumF": 120972,
       "sumI": -74252,
       "sumR": -47258,
       "cmf": 0.5,
-      "vwapGap": 56.8,
+      "vwapGap": 53.1,
       "adTrend": "flat",
       "volDiverge": false,
       "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 351500,
+          "close": 342500,
           "foreign": -10137,
           "inst": 12032,
           "retail": -3933
@@ -2742,9 +2742,9 @@
     "108490": {
       "code": "108490",
       "name": "로보티즈",
-      "price": 262000,
-      "chg": -3.85,
-      "vol": 143073,
+      "price": 260000,
+      "chg": -1.33,
+      "vol": 83332,
       "foreignRatio": 6.66,
       "themes": [
         "로봇"
@@ -2753,14 +2753,14 @@
       "sumI": -388802,
       "sumR": 321710,
       "cmf": -0.51,
-      "vwapGap": -7.5,
+      "vwapGap": -7.0,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 262000,
+          "close": 263500,
           "foreign": -16065,
           "inst": -42279,
           "retail": 60010
@@ -2812,23 +2812,23 @@
     "028300": {
       "code": "028300",
       "name": "HLB",
-      "price": 28250,
-      "chg": -2.75,
-      "vol": 242381,
+      "price": 28500,
+      "chg": 0.71,
+      "vol": 159918,
       "foreignRatio": 12.8,
       "themes": [],
       "sumF": -394178,
       "sumI": -216955,
       "sumR": 601484,
       "cmf": -0.5,
-      "vwapGap": -1.2,
+      "vwapGap": -1.0,
       "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
+      "volDiverge": true,
+      "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
-          "close": 28250,
+          "close": 28300,
           "foreign": 13380,
           "inst": -26571,
           "retail": 14259
@@ -2880,9 +2880,9 @@
     "039030": {
       "code": "039030",
       "name": "이오테크닉스",
-      "price": 298500,
-      "chg": -6.28,
-      "vol": 61825,
+      "price": 296500,
+      "chg": -1.5,
+      "vol": 81190,
       "foreignRatio": 25.92,
       "themes": [
         "HBM반도체"
@@ -2891,14 +2891,14 @@
       "sumI": -107410,
       "sumR": 5249,
       "cmf": -0.63,
-      "vwapGap": -1.8,
+      "vwapGap": -1.0,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 298500,
+          "close": 301000,
           "foreign": 13771,
           "inst": -19506,
           "retail": 4116
@@ -2947,94 +2947,26 @@
         }
       ]
     },
-    "240810": {
-      "code": "240810",
-      "name": "원익IPS",
-      "price": 71500,
-      "chg": -7.38,
-      "vol": 495972,
-      "foreignRatio": 15.52,
-      "themes": [],
-      "sumF": 114583,
-      "sumI": -62231,
-      "sumR": -14804,
-      "cmf": 0.78,
-      "vwapGap": -0.1,
-      "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 71500,
-          "foreign": 5232,
-          "inst": -96273,
-          "retail": 77387
-        },
-        {
-          "date": "20261221",
-          "close": 77200,
-          "foreign": -23542,
-          "inst": 26118,
-          "retail": 4210
-        },
-        {
-          "date": "20261218",
-          "close": 75600,
-          "foreign": -46881,
-          "inst": 6031,
-          "retail": 42444
-        },
-        {
-          "date": "20261217",
-          "close": 77400,
-          "foreign": 49153,
-          "inst": 152656,
-          "retail": -201615
-        },
-        {
-          "date": "20261216",
-          "close": 71200,
-          "foreign": 66056,
-          "inst": 45916,
-          "retail": -109838
-        },
-        {
-          "date": "20261215",
-          "close": 68800,
-          "foreign": 32162,
-          "inst": 9146,
-          "retail": -24781
-        },
-        {
-          "date": "20261214",
-          "close": 67600,
-          "foreign": -48490,
-          "inst": -55848,
-          "retail": 104529
-        }
-      ]
-    },
     "403870": {
       "code": "403870",
       "name": "HPSP",
-      "price": 41900,
-      "chg": -5.84,
-      "vol": 874589,
+      "price": 42350,
+      "chg": -0.12,
+      "vol": 597222,
       "foreignRatio": 29.56,
       "themes": [],
       "sumF": -364199,
       "sumI": -771468,
       "sumR": -1014657,
       "cmf": -0.53,
-      "vwapGap": 0.7,
+      "vwapGap": 1.8,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 41900,
+          "close": 42400,
           "foreign": -25472,
           "inst": -133256,
           "retail": 10381
@@ -3083,26 +3015,94 @@
         }
       ]
     },
+    "240810": {
+      "code": "240810",
+      "name": "원익IPS",
+      "price": 70300,
+      "chg": -2.23,
+      "vol": 377320,
+      "foreignRatio": 15.52,
+      "themes": [],
+      "sumF": 114583,
+      "sumI": -62231,
+      "sumR": -14804,
+      "cmf": 0.78,
+      "vwapGap": 0.4,
+      "adTrend": "flat",
+      "volDiverge": true,
+      "scenario": "stealth",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 71900,
+          "foreign": 5232,
+          "inst": -96273,
+          "retail": 77387
+        },
+        {
+          "date": "20261221",
+          "close": 77200,
+          "foreign": -23542,
+          "inst": 26118,
+          "retail": 4210
+        },
+        {
+          "date": "20261218",
+          "close": 75600,
+          "foreign": -46881,
+          "inst": 6031,
+          "retail": 42444
+        },
+        {
+          "date": "20261217",
+          "close": 77400,
+          "foreign": 49153,
+          "inst": 152656,
+          "retail": -201615
+        },
+        {
+          "date": "20261216",
+          "close": 71200,
+          "foreign": 66056,
+          "inst": 45916,
+          "retail": -109838
+        },
+        {
+          "date": "20261215",
+          "close": 68800,
+          "foreign": 32162,
+          "inst": 9146,
+          "retail": -24781
+        },
+        {
+          "date": "20261214",
+          "close": 67600,
+          "foreign": -48490,
+          "inst": -55848,
+          "retail": 104529
+        }
+      ]
+    },
     "031980": {
       "code": "031980",
       "name": "KSQ150",
-      "price": 152400,
-      "chg": -7.58,
-      "vol": 118862,
+      "price": 154900,
+      "chg": 0.32,
+      "vol": 119868,
       "foreignRatio": 5.55,
       "themes": [],
       "sumF": -70668,
       "sumI": 80390,
       "sumR": -13950,
       "cmf": 0.41,
-      "vwapGap": 11.5,
+      "vwapGap": 12.9,
       "adTrend": "up",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 152400,
+          "close": 154400,
           "foreign": -12192,
           "inst": 16807,
           "retail": -3886
@@ -3154,23 +3154,23 @@
     "298380": {
       "code": "298380",
       "name": "에이비엘바이오",
-      "price": 53100,
-      "chg": 0.95,
-      "vol": 542567,
+      "price": 51900,
+      "chg": -2.08,
+      "vol": 286084,
       "foreignRatio": 9.96,
       "themes": [],
       "sumF": -2803903,
       "sumI": 1140287,
       "sumR": 998920,
       "cmf": -0.62,
-      "vwapGap": 11.9,
+      "vwapGap": 11.7,
       "adTrend": "down",
-      "volDiverge": true,
-      "scenario": "distribute",
+      "volDiverge": false,
+      "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 53100,
+          "close": 53000,
           "foreign": -190209,
           "inst": 50645,
           "retail": 130345
@@ -3219,94 +3219,26 @@
         }
       ]
     },
-    "226950": {
-      "code": "226950",
-      "name": "올릭스",
-      "price": 113100,
-      "chg": -2.5,
-      "vol": 216955,
-      "foreignRatio": 8.28,
-      "themes": [],
-      "sumF": -429237,
-      "sumI": 660576,
-      "sumR": -316818,
-      "cmf": 0.42,
-      "vwapGap": 4.8,
-      "adTrend": "up",
-      "volDiverge": true,
-      "scenario": "stealth",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 113100,
-          "foreign": -28402,
-          "inst": -17459,
-          "retail": 33164
-        },
-        {
-          "date": "20261221",
-          "close": 116000,
-          "foreign": 5675,
-          "inst": 14473,
-          "retail": -20516
-        },
-        {
-          "date": "20261218",
-          "close": 114300,
-          "foreign": 11544,
-          "inst": 39537,
-          "retail": -49773
-        },
-        {
-          "date": "20261217",
-          "close": 111100,
-          "foreign": -24997,
-          "inst": 37434,
-          "retail": -15104
-        },
-        {
-          "date": "20261216",
-          "close": 111500,
-          "foreign": -135936,
-          "inst": 86631,
-          "retail": 44813
-        },
-        {
-          "date": "20261215",
-          "close": 114000,
-          "foreign": -75438,
-          "inst": 130325,
-          "retail": -50922
-        },
-        {
-          "date": "20261214",
-          "close": 108900,
-          "foreign": -27452,
-          "inst": 88432,
-          "retail": -55420
-        }
-      ]
-    },
     "319660": {
       "code": "319660",
       "name": "KSQ150",
-      "price": 87900,
-      "chg": -9.01,
-      "vol": 237630,
+      "price": 85600,
+      "chg": -3.17,
+      "vol": 158898,
       "foreignRatio": 23.57,
       "themes": [],
       "sumF": 393670,
       "sumI": -314828,
       "sumR": -73217,
       "cmf": 0.52,
-      "vwapGap": 3.3,
+      "vwapGap": 3.9,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 87900,
+          "close": 88400,
           "foreign": 32102,
           "inst": -88717,
           "retail": 56775
@@ -3358,23 +3290,23 @@
     "437730": {
       "code": "437730",
       "name": "KSQ150",
-      "price": 77200,
-      "chg": -3.26,
-      "vol": 524726,
+      "price": 76100,
+      "chg": -2.06,
+      "vol": 288055,
       "foreignRatio": 2.54,
       "themes": [],
       "sumF": -199406,
       "sumI": -188098,
       "sumR": 424957,
       "cmf": -0.48,
-      "vwapGap": 7.4,
+      "vwapGap": 8.0,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 77200,
+          "close": 77700,
           "foreign": 91326,
           "inst": -69465,
           "retail": -16662
@@ -3423,162 +3355,26 @@
         }
       ]
     },
-    "095340": {
-      "code": "095340",
-      "name": "ISC",
-      "price": 117900,
-      "chg": -3.99,
-      "vol": 123489,
-      "foreignRatio": 26.19,
-      "themes": [],
-      "sumF": 106363,
-      "sumI": -208676,
-      "sumR": 100444,
-      "cmf": -0.5,
-      "vwapGap": -2.5,
-      "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 117900,
-          "foreign": 22096,
-          "inst": -26031,
-          "retail": 4072
-        },
-        {
-          "date": "20261221",
-          "close": 122800,
-          "foreign": -28347,
-          "inst": 12863,
-          "retail": 16119
-        },
-        {
-          "date": "20261218",
-          "close": 118600,
-          "foreign": -2144,
-          "inst": 3540,
-          "retail": -844
-        },
-        {
-          "date": "20261217",
-          "close": 120000,
-          "foreign": 7205,
-          "inst": 6105,
-          "retail": -17577
-        },
-        {
-          "date": "20261216",
-          "close": 114300,
-          "foreign": -15341,
-          "inst": 20732,
-          "retail": -5521
-        },
-        {
-          "date": "20261215",
-          "close": 112000,
-          "foreign": 37449,
-          "inst": -43914,
-          "retail": 6872
-        },
-        {
-          "date": "20261214",
-          "close": 111600,
-          "foreign": 18125,
-          "inst": 9955,
-          "retail": -28032
-        }
-      ]
-    },
-    "141080": {
-      "code": "141080",
-      "name": "리가켐바이오",
-      "price": 66900,
-      "chg": -0.74,
-      "vol": 175096,
-      "foreignRatio": 11.73,
-      "themes": [],
-      "sumF": -893634,
-      "sumI": 597808,
-      "sumR": 276254,
-      "cmf": -0.52,
-      "vwapGap": 1.8,
-      "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 66900,
-          "foreign": -39949,
-          "inst": 3055,
-          "retail": 37488
-        },
-        {
-          "date": "20261221",
-          "close": 67400,
-          "foreign": -50035,
-          "inst": 20013,
-          "retail": 34494
-        },
-        {
-          "date": "20261218",
-          "close": 67300,
-          "foreign": -10125,
-          "inst": 72170,
-          "retail": -56115
-        },
-        {
-          "date": "20261217",
-          "close": 66700,
-          "foreign": -32435,
-          "inst": 3919,
-          "retail": 27567
-        },
-        {
-          "date": "20261216",
-          "close": 66700,
-          "foreign": -177745,
-          "inst": -7934,
-          "retail": 191643
-        },
-        {
-          "date": "20261215",
-          "close": 72400,
-          "foreign": -198015,
-          "inst": 134689,
-          "retail": 47540
-        },
-        {
-          "date": "20261214",
-          "close": 69200,
-          "foreign": 74308,
-          "inst": 73507,
-          "retail": -146603
-        }
-      ]
-    },
     "145020": {
       "code": "145020",
       "name": "휴젤",
-      "price": 200000,
-      "chg": -0.25,
-      "vol": 16596,
+      "price": 201500,
+      "chg": 0.5,
+      "vol": 11989,
       "foreignRatio": 59.2,
       "themes": [],
       "sumF": 13674,
       "sumI": 6700,
       "sumR": -20890,
       "cmf": 0.49,
-      "vwapGap": -2.9,
+      "vwapGap": -2.6,
       "adTrend": "up",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 200000,
+          "close": 200500,
           "foreign": 5074,
           "inst": -5073,
           "retail": 8
@@ -3627,94 +3423,162 @@
         }
       ]
     },
-    "087010": {
-      "code": "087010",
-      "name": "펩트론",
-      "price": 102100,
-      "chg": 10.5,
-      "vol": 368959,
-      "foreignRatio": 6.54,
+    "226950": {
+      "code": "226950",
+      "name": "올릭스",
+      "price": 107900,
+      "chg": -4.17,
+      "vol": 182553,
+      "foreignRatio": 8.28,
       "themes": [],
-      "sumF": 243658,
-      "sumI": -10696,
-      "sumR": -225874,
-      "cmf": 0.51,
-      "vwapGap": 19.4,
-      "adTrend": "flat",
-      "volDiverge": false,
-      "scenario": "accumulate",
+      "sumF": -429237,
+      "sumI": 660576,
+      "sumR": -316818,
+      "cmf": 0.42,
+      "vwapGap": 4.4,
+      "adTrend": "up",
+      "volDiverge": true,
+      "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 102100,
-          "foreign": -33974,
-          "inst": 38231,
-          "retail": -3526
+          "close": 112600,
+          "foreign": -28402,
+          "inst": -17459,
+          "retail": 33164
         },
         {
           "date": "20261221",
-          "close": 92400,
-          "foreign": -21508,
-          "inst": 17131,
-          "retail": 4255
+          "close": 116000,
+          "foreign": 5675,
+          "inst": 14473,
+          "retail": -20516
         },
         {
           "date": "20261218",
-          "close": 87500,
-          "foreign": 30511,
-          "inst": 22654,
-          "retail": -53010
+          "close": 114300,
+          "foreign": 11544,
+          "inst": 39537,
+          "retail": -49773
         },
         {
           "date": "20261217",
-          "close": 78400,
-          "foreign": 7771,
-          "inst": -8468,
-          "retail": 197
+          "close": 111100,
+          "foreign": -24997,
+          "inst": 37434,
+          "retail": -15104
         },
         {
           "date": "20261216",
-          "close": 77400,
-          "foreign": -55000,
-          "inst": -14842,
-          "retail": 68790
+          "close": 111500,
+          "foreign": -135936,
+          "inst": 86631,
+          "retail": 44813
         },
         {
           "date": "20261215",
-          "close": 84300,
-          "foreign": 1510,
-          "inst": 26076,
-          "retail": -27904
+          "close": 114000,
+          "foreign": -75438,
+          "inst": 130325,
+          "retail": -50922
         },
         {
           "date": "20261214",
-          "close": 75700,
-          "foreign": 132589,
-          "inst": -32750,
-          "retail": -91672
+          "close": 108900,
+          "foreign": -27452,
+          "inst": 88432,
+          "retail": -55420
         }
       ]
     },
-    "214450": {
-      "code": "214450",
-      "name": "파마리서치",
-      "price": 228000,
-      "chg": -1.51,
-      "vol": 31775,
-      "foreignRatio": 17.69,
+    "141080": {
+      "code": "141080",
+      "name": "리가켐바이오",
+      "price": 65700,
+      "chg": -1.35,
+      "vol": 124641,
+      "foreignRatio": 11.73,
       "themes": [],
-      "sumF": 189838,
-      "sumI": -202106,
-      "sumR": 20598,
-      "cmf": -0.37,
-      "vwapGap": -10.4,
+      "sumF": -893634,
+      "sumI": 597808,
+      "sumR": 276254,
+      "cmf": -0.52,
+      "vwapGap": 1.4,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 228000,
+          "close": 66600,
+          "foreign": -39949,
+          "inst": 3055,
+          "retail": 37488
+        },
+        {
+          "date": "20261221",
+          "close": 67400,
+          "foreign": -50035,
+          "inst": 20013,
+          "retail": 34494
+        },
+        {
+          "date": "20261218",
+          "close": 67300,
+          "foreign": -10125,
+          "inst": 72170,
+          "retail": -56115
+        },
+        {
+          "date": "20261217",
+          "close": 66700,
+          "foreign": -32435,
+          "inst": 3919,
+          "retail": 27567
+        },
+        {
+          "date": "20261216",
+          "close": 66700,
+          "foreign": -177745,
+          "inst": -7934,
+          "retail": 191643
+        },
+        {
+          "date": "20261215",
+          "close": 72400,
+          "foreign": -198015,
+          "inst": 134689,
+          "retail": 47540
+        },
+        {
+          "date": "20261214",
+          "close": 69200,
+          "foreign": 74308,
+          "inst": 73507,
+          "retail": -146603
+        }
+      ]
+    },
+    "214450": {
+      "code": "214450",
+      "name": "파마리서치",
+      "price": 229500,
+      "chg": 0.44,
+      "vol": 35652,
+      "foreignRatio": 17.69,
+      "themes": [],
+      "sumF": 189838,
+      "sumI": -202106,
+      "sumR": 20598,
+      "cmf": -0.37,
+      "vwapGap": -10.2,
+      "adTrend": "down",
+      "volDiverge": true,
+      "scenario": "distribute",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 228500,
           "foreign": 4967,
           "inst": -6412,
           "retail": 1525
@@ -3763,26 +3627,162 @@
         }
       ]
     },
-    "058610": {
-      "code": "058610",
-      "name": "KSQ150",
-      "price": 105400,
-      "chg": -0.38,
-      "vol": 246860,
-      "foreignRatio": 5.24,
+    "095340": {
+      "code": "095340",
+      "name": "ISC",
+      "price": 111200,
+      "chg": -7.02,
+      "vol": 158425,
+      "foreignRatio": 26.19,
       "themes": [],
-      "sumF": 37214,
-      "sumI": 43111,
-      "sumR": -89118,
-      "cmf": 0.47,
-      "vwapGap": 3.4,
+      "sumF": 106363,
+      "sumI": -208676,
+      "sumR": 100444,
+      "cmf": -0.5,
+      "vwapGap": -1.2,
+      "adTrend": "down",
+      "volDiverge": false,
+      "scenario": "exit",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 119600,
+          "foreign": 22096,
+          "inst": -26031,
+          "retail": 4072
+        },
+        {
+          "date": "20261221",
+          "close": 122800,
+          "foreign": -28347,
+          "inst": 12863,
+          "retail": 16119
+        },
+        {
+          "date": "20261218",
+          "close": 118600,
+          "foreign": -2144,
+          "inst": 3540,
+          "retail": -844
+        },
+        {
+          "date": "20261217",
+          "close": 120000,
+          "foreign": 7205,
+          "inst": 6105,
+          "retail": -17577
+        },
+        {
+          "date": "20261216",
+          "close": 114300,
+          "foreign": -15341,
+          "inst": 20732,
+          "retail": -5521
+        },
+        {
+          "date": "20261215",
+          "close": 112000,
+          "foreign": 37449,
+          "inst": -43914,
+          "retail": 6872
+        },
+        {
+          "date": "20261214",
+          "close": 111600,
+          "foreign": 18125,
+          "inst": 9955,
+          "retail": -28032
+        }
+      ]
+    },
+    "087010": {
+      "code": "087010",
+      "name": "펩트론",
+      "price": 99500,
+      "chg": -2.93,
+      "vol": 195087,
+      "foreignRatio": 6.54,
+      "themes": [],
+      "sumF": 243658,
+      "sumI": -10696,
+      "sumR": -225874,
+      "cmf": 0.51,
+      "vwapGap": 19.8,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 105400,
+          "close": 102500,
+          "foreign": -33974,
+          "inst": 38231,
+          "retail": -3526
+        },
+        {
+          "date": "20261221",
+          "close": 92400,
+          "foreign": -21508,
+          "inst": 17131,
+          "retail": 4255
+        },
+        {
+          "date": "20261218",
+          "close": 87500,
+          "foreign": 30511,
+          "inst": 22654,
+          "retail": -53010
+        },
+        {
+          "date": "20261217",
+          "close": 78400,
+          "foreign": 7771,
+          "inst": -8468,
+          "retail": 197
+        },
+        {
+          "date": "20261216",
+          "close": 77400,
+          "foreign": -55000,
+          "inst": -14842,
+          "retail": 68790
+        },
+        {
+          "date": "20261215",
+          "close": 84300,
+          "foreign": 1510,
+          "inst": 26076,
+          "retail": -27904
+        },
+        {
+          "date": "20261214",
+          "close": 75700,
+          "foreign": 132589,
+          "inst": -32750,
+          "retail": -91672
+        }
+      ]
+    },
+    "058610": {
+      "code": "058610",
+      "name": "KSQ150",
+      "price": 104100,
+      "chg": -2.25,
+      "vol": 138901,
+      "foreignRatio": 5.24,
+      "themes": [],
+      "sumF": 37214,
+      "sumI": 43111,
+      "sumR": -89118,
+      "cmf": 0.47,
+      "vwapGap": 4.4,
+      "adTrend": "flat",
+      "volDiverge": true,
+      "scenario": "stealth",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 106500,
           "foreign": 72074,
           "inst": -4452,
           "retail": -66818
@@ -3831,26 +3831,162 @@
         }
       ]
     },
+    "140410": {
+      "code": "140410",
+      "name": "KOSDAQ",
+      "price": 73500,
+      "chg": 10.53,
+      "vol": 362235,
+      "foreignRatio": 21.73,
+      "themes": [],
+      "sumF": 74042,
+      "sumI": -105964,
+      "sumR": 124740,
+      "cmf": -0.2,
+      "vwapGap": 3.4,
+      "adTrend": "down",
+      "volDiverge": true,
+      "scenario": "distribute",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 66500,
+          "foreign": -24862,
+          "inst": 173,
+          "retail": 25966
+        },
+        {
+          "date": "20261221",
+          "close": 67800,
+          "foreign": 11613,
+          "inst": -318,
+          "retail": -882
+        },
+        {
+          "date": "20261218",
+          "close": 65600,
+          "foreign": 10987,
+          "inst": -23388,
+          "retail": 25185
+        },
+        {
+          "date": "20261217",
+          "close": 66100,
+          "foreign": 115978,
+          "inst": 410,
+          "retail": -103217
+        },
+        {
+          "date": "20261216",
+          "close": 60300,
+          "foreign": -84501,
+          "inst": -89025,
+          "retail": 175053
+        },
+        {
+          "date": "20261215",
+          "close": 65200,
+          "foreign": -31438,
+          "inst": 186,
+          "retail": 35052
+        },
+        {
+          "date": "20261214",
+          "close": 64800,
+          "foreign": 63993,
+          "inst": 259,
+          "retail": -56819
+        }
+      ]
+    },
+    "218410": {
+      "code": "218410",
+      "name": "KSQ150",
+      "price": 85400,
+      "chg": 5.3,
+      "vol": 306998,
+      "foreignRatio": 13.29,
+      "themes": [],
+      "sumF": -162391,
+      "sumI": 1037754,
+      "sumR": -896294,
+      "cmf": 0.49,
+      "vwapGap": 13.4,
+      "adTrend": "flat",
+      "volDiverge": false,
+      "scenario": "accumulate",
+      "days": [
+        {
+          "date": "20261222",
+          "close": 81100,
+          "foreign": 83384,
+          "inst": -89436,
+          "retail": 6175
+        },
+        {
+          "date": "20261221",
+          "close": 83900,
+          "foreign": -25000,
+          "inst": 75348,
+          "retail": -46651
+        },
+        {
+          "date": "20261218",
+          "close": 81200,
+          "foreign": 31625,
+          "inst": 12285,
+          "retail": -46501
+        },
+        {
+          "date": "20261217",
+          "close": 80000,
+          "foreign": 25229,
+          "inst": 21298,
+          "retail": -54592
+        },
+        {
+          "date": "20261216",
+          "close": 79000,
+          "foreign": -98392,
+          "inst": 140885,
+          "retail": -50794
+        },
+        {
+          "date": "20261215",
+          "close": 78600,
+          "foreign": -39322,
+          "inst": 117941,
+          "retail": -95947
+        },
+        {
+          "date": "20261214",
+          "close": 73200,
+          "foreign": -72162,
+          "inst": 118198,
+          "retail": -46835
+        }
+      ]
+    },
     "030530": {
       "code": "030530",
       "name": "KSQ150",
-      "price": 29600,
-      "chg": -4.82,
-      "vol": 1696821,
+      "price": 29200,
+      "chg": -1.85,
+      "vol": 670086,
       "foreignRatio": 3.13,
       "themes": [],
       "sumF": -812104,
       "sumI": -694149,
       "sumR": 1554128,
       "cmf": -0.49,
-      "vwapGap": -2.5,
+      "vwapGap": -2.0,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 29600,
+          "close": 29750,
           "foreign": -358263,
           "inst": -22324,
           "retail": 387272
@@ -3902,23 +4038,23 @@
     "010170": {
       "code": "010170",
       "name": "대한항공",
-      "price": 13930,
-      "chg": -5.88,
-      "vol": 3239334,
+      "price": 13890,
+      "chg": -1.0,
+      "vol": 2064649,
       "foreignRatio": 3.22,
       "themes": [],
       "sumF": -5709196,
       "sumI": 7981508,
       "sumR": -2127678,
       "cmf": 0.52,
-      "vwapGap": -5.6,
+      "vwapGap": -4.9,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 13930,
+          "close": 14030,
           "foreign": -236369,
           "inst": -66018,
           "retail": 259566
@@ -3967,148 +4103,12 @@
         }
       ]
     },
-    "218410": {
-      "code": "218410",
-      "name": "KSQ150",
-      "price": 79900,
-      "chg": -4.77,
-      "vol": 398892,
-      "foreignRatio": 13.29,
-      "themes": [],
-      "sumF": -162391,
-      "sumI": 1037754,
-      "sumR": -896294,
-      "cmf": 0.49,
-      "vwapGap": 11.8,
-      "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 79900,
-          "foreign": 83384,
-          "inst": -89436,
-          "retail": 6175
-        },
-        {
-          "date": "20261221",
-          "close": 83900,
-          "foreign": -25000,
-          "inst": 75348,
-          "retail": -46651
-        },
-        {
-          "date": "20261218",
-          "close": 81200,
-          "foreign": 31625,
-          "inst": 12285,
-          "retail": -46501
-        },
-        {
-          "date": "20261217",
-          "close": 80000,
-          "foreign": 25229,
-          "inst": 21298,
-          "retail": -54592
-        },
-        {
-          "date": "20261216",
-          "close": 79000,
-          "foreign": -98392,
-          "inst": 140885,
-          "retail": -50794
-        },
-        {
-          "date": "20261215",
-          "close": 78600,
-          "foreign": -39322,
-          "inst": 117941,
-          "retail": -95947
-        },
-        {
-          "date": "20261214",
-          "close": 73200,
-          "foreign": -72162,
-          "inst": 118198,
-          "retail": -46835
-        }
-      ]
-    },
-    "041510": {
-      "code": "041510",
-      "name": "KSQ150",
-      "price": 91200,
-      "chg": 4.83,
-      "vol": 145906,
-      "foreignRatio": 28.35,
-      "themes": [],
-      "sumF": 43780,
-      "sumI": -22277,
-      "sumR": -12989,
-      "cmf": 0.62,
-      "vwapGap": -1.9,
-      "adTrend": "up",
-      "volDiverge": false,
-      "scenario": "accumulate",
-      "days": [
-        {
-          "date": "20261222",
-          "close": 91200,
-          "foreign": 17426,
-          "inst": 20392,
-          "retail": -26228
-        },
-        {
-          "date": "20261221",
-          "close": 87000,
-          "foreign": 2163,
-          "inst": -8376,
-          "retail": 6402
-        },
-        {
-          "date": "20261218",
-          "close": 86400,
-          "foreign": -2353,
-          "inst": -1938,
-          "retail": 4288
-        },
-        {
-          "date": "20261217",
-          "close": 87400,
-          "foreign": 15239,
-          "inst": -30193,
-          "retail": 14961
-        },
-        {
-          "date": "20261216",
-          "close": 89200,
-          "foreign": -2994,
-          "inst": -11881,
-          "retail": 14785
-        },
-        {
-          "date": "20261215",
-          "close": 94200,
-          "foreign": -18533,
-          "inst": 25722,
-          "retail": -7045
-        },
-        {
-          "date": "20261214",
-          "close": 94200,
-          "foreign": -15826,
-          "inst": 42804,
-          "retail": -26923
-        }
-      ]
-    },
     "267260": {
       "code": "267260",
       "name": "HD현대일렉트릭",
-      "price": 547000,
-      "chg": -4.2,
-      "vol": 164174,
+      "price": 550000,
+      "chg": -0.72,
+      "vol": 68989,
       "foreignRatio": 32.9,
       "themes": [
         "전력설비"
@@ -4117,14 +4117,14 @@
       "sumI": 425840,
       "sumR": -104018,
       "cmf": 0.5,
-      "vwapGap": 7.8,
+      "vwapGap": 9.1,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 547000,
+          "close": 554000,
           "foreign": -3210,
           "inst": 301,
           "retail": 2435
@@ -4176,9 +4176,9 @@
     "298040": {
       "code": "298040",
       "name": "효성중공업",
-      "price": 2182000,
-      "chg": -1.89,
-      "vol": 21927,
+      "price": 2221000,
+      "chg": 0.63,
+      "vol": 26848,
       "foreignRatio": 25.96,
       "themes": [
         "전력설비"
@@ -4187,14 +4187,14 @@
       "sumI": 26619,
       "sumR": -83050,
       "cmf": 0.51,
-      "vwapGap": 5.5,
+      "vwapGap": 6.6,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 2182000,
+          "close": 2207000,
           "foreign": 1874,
           "inst": -1846,
           "retail": 35
@@ -4246,9 +4246,9 @@
     "033100": {
       "code": "033100",
       "name": "제룡전기",
-      "price": 38150,
-      "chg": -1.93,
-      "vol": 26052,
+      "price": 38350,
+      "chg": 0.52,
+      "vol": 24175,
       "foreignRatio": 8.11,
       "themes": [
         "전력설비"
@@ -4259,8 +4259,8 @@
       "cmf": -0.5,
       "vwapGap": -1.9,
       "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
+      "volDiverge": true,
+      "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
@@ -4316,9 +4316,9 @@
     "062040": {
       "code": "062040",
       "name": "산일전기",
-      "price": 136200,
-      "chg": -4.42,
-      "vol": 107782,
+      "price": 138000,
+      "chg": -0.22,
+      "vol": 96931,
       "foreignRatio": 15.49,
       "themes": [
         "전력설비"
@@ -4327,14 +4327,14 @@
       "sumI": 377167,
       "sumR": -96603,
       "cmf": 0.51,
-      "vwapGap": 5.5,
+      "vwapGap": 7.0,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 136200,
+          "close": 138300,
           "foreign": -4412,
           "inst": -3508,
           "retail": 7833
@@ -4403,6 +4403,13 @@
       "scenario": "neutral",
       "days": [
         {
+          "date": "20261222",
+          "close": 932,
+          "foreign": 0,
+          "inst": 0,
+          "retail": 0
+        },
+        {
           "date": "20261221",
           "close": 932,
           "foreign": 0,
@@ -4443,22 +4450,15 @@
           "foreign": 0,
           "inst": 0,
           "retail": 0
-        },
-        {
-          "date": "20261211",
-          "close": 932,
-          "foreign": 0,
-          "inst": 0,
-          "retail": 0
         }
       ]
     },
     "042700": {
       "code": "042700",
       "name": "한미반도체",
-      "price": 166900,
-      "chg": -7.17,
-      "vol": 501342,
+      "price": 168500,
+      "chg": 0.24,
+      "vol": 293924,
       "foreignRatio": 7.55,
       "themes": [
         "HBM반도체"
@@ -4467,14 +4467,14 @@
       "sumI": 223813,
       "sumR": -174050,
       "cmf": 0.51,
-      "vwapGap": -0.9,
+      "vwapGap": -0.2,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 166900,
+          "close": 168100,
           "foreign": -39692,
           "inst": -106240,
           "retail": 145019
@@ -4526,9 +4526,9 @@
     "394280": {
       "code": "394280",
       "name": "오픈엣지테크놀로지",
-      "price": 8120,
-      "chg": -6.24,
-      "vol": 112854,
+      "price": 8160,
+      "chg": -1.09,
+      "vol": 99707,
       "foreignRatio": 3.61,
       "themes": [
         "HBM반도체"
@@ -4537,14 +4537,14 @@
       "sumI": 28092,
       "sumR": -99859,
       "cmf": 0.5,
-      "vwapGap": 12.3,
+      "vwapGap": 14.0,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 8120,
+          "close": 8250,
           "foreign": 21048,
           "inst": 1921,
           "retail": -22969
@@ -4596,9 +4596,9 @@
     "042660": {
       "code": "042660",
       "name": "한화오션",
-      "price": 51600,
-      "chg": -0.77,
-      "vol": 813849,
+      "price": 53000,
+      "chg": 1.92,
+      "vol": 469334,
       "foreignRatio": 9.62,
       "themes": [
         "조선"
@@ -4607,14 +4607,14 @@
       "sumI": 1848652,
       "sumR": -534364,
       "cmf": 0.35,
-      "vwapGap": 4.3,
+      "vwapGap": 5.1,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 51600,
+          "close": 52000,
           "foreign": 30116,
           "inst": 10833,
           "retail": -44159
@@ -4666,9 +4666,9 @@
     "010140": {
       "code": "010140",
       "name": "삼성중공업",
-      "price": 15950,
-      "chg": -0.31,
-      "vol": 2912081,
+      "price": 16130,
+      "chg": 0.44,
+      "vol": 2107061,
       "foreignRatio": 28.61,
       "themes": [
         "조선"
@@ -4677,14 +4677,14 @@
       "sumI": -633145,
       "sumR": -949617,
       "cmf": 0.54,
-      "vwapGap": 2.8,
+      "vwapGap": 3.5,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 15950,
+          "close": 16060,
           "foreign": -326851,
           "inst": 587836,
           "retail": -231732
@@ -4736,9 +4736,9 @@
     "009540": {
       "code": "009540",
       "name": "HD한국조선해양",
-      "price": 267000,
-      "chg": 2.1,
-      "vol": 169988,
+      "price": 274500,
+      "chg": 3.0,
+      "vol": 108620,
       "foreignRatio": 32.64,
       "themes": [
         "조선"
@@ -4747,14 +4747,14 @@
       "sumI": 579585,
       "sumR": -124596,
       "cmf": 0.49,
-      "vwapGap": 7.8,
+      "vwapGap": 7.6,
       "adTrend": "flat",
       "volDiverge": false,
       "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 267000,
+          "close": 266500,
           "foreign": -21809,
           "inst": 33349,
           "retail": -12205
@@ -4806,9 +4806,9 @@
     "071970": {
       "code": "071970",
       "name": "HD현대마린엔진",
-      "price": 39400,
-      "chg": -2.72,
-      "vol": 145525,
+      "price": 39700,
+      "chg": 0.51,
+      "vol": 81732,
       "foreignRatio": 13.88,
       "themes": [
         "조선"
@@ -4817,14 +4817,14 @@
       "sumI": 155991,
       "sumR": -201298,
       "cmf": 0.53,
-      "vwapGap": 3.6,
+      "vwapGap": 3.8,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 39400,
+          "close": 39500,
           "foreign": -31495,
           "inst": -12116,
           "retail": 43596
@@ -4876,9 +4876,9 @@
     "051910": {
       "code": "051910",
       "name": "LG화학",
-      "price": 263500,
-      "chg": -0.75,
-      "vol": 102568,
+      "price": 265000,
+      "chg": -0.56,
+      "vol": 74482,
       "foreignRatio": 36.01,
       "themes": [
         "2차전지"
@@ -4887,14 +4887,14 @@
       "sumI": 510968,
       "sumR": -311392,
       "cmf": 0.5,
-      "vwapGap": 8.8,
+      "vwapGap": 10.0,
       "adTrend": "up",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 263500,
+          "close": 266500,
           "foreign": -5084,
           "inst": 12973,
           "retail": -7708
@@ -4946,9 +4946,9 @@
     "121600": {
       "code": "121600",
       "name": "나노신소재",
-      "price": 77800,
-      "chg": -2.75,
-      "vol": 131747,
+      "price": 78300,
+      "chg": -0.38,
+      "vol": 70498,
       "foreignRatio": 5.4,
       "themes": [
         "2차전지"
@@ -4957,14 +4957,14 @@
       "sumI": 718549,
       "sumR": -595272,
       "cmf": 0.5,
-      "vwapGap": 3.3,
+      "vwapGap": 4.3,
       "adTrend": "flat",
       "volDiverge": true,
       "scenario": "stealth",
       "days": [
         {
           "date": "20261222",
-          "close": 77800,
+          "close": 78600,
           "foreign": 6521,
           "inst": -14361,
           "retail": 7922
@@ -5016,9 +5016,9 @@
     "047810": {
       "code": "047810",
       "name": "한국항공우주",
-      "price": 106500,
-      "chg": 6.93,
-      "vol": 707099,
+      "price": 110000,
+      "chg": 3.29,
+      "vol": 323734,
       "foreignRatio": 23.36,
       "themes": [
         "방산"
@@ -5086,9 +5086,9 @@
     "079550": {
       "code": "079550",
       "name": "LIG넥스원",
-      "price": 428000,
-      "chg": 2.27,
-      "vol": 237390,
+      "price": 437000,
+      "chg": 1.63,
+      "vol": 69530,
       "foreignRatio": 28.54,
       "themes": [
         "방산"
@@ -5097,14 +5097,14 @@
       "sumI": 73673,
       "sumR": -244239,
       "cmf": 0.5,
-      "vwapGap": 1.1,
+      "vwapGap": 1.5,
       "adTrend": "flat",
       "volDiverge": false,
       "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 428000,
+          "close": 430000,
           "foreign": -6489,
           "inst": 43662,
           "retail": -37288
@@ -5156,9 +5156,9 @@
     "065450": {
       "code": "065450",
       "name": "빅텍",
-      "price": 2890,
-      "chg": -0.34,
-      "vol": 345198,
+      "price": 2900,
+      "chg": 1.22,
+      "vol": 161878,
       "foreignRatio": 1.19,
       "themes": [
         "방산"
@@ -5167,14 +5167,14 @@
       "sumI": 7487,
       "sumR": -768331,
       "cmf": 0.48,
-      "vwapGap": 3.9,
+      "vwapGap": 3.0,
       "adTrend": "flat",
-      "volDiverge": true,
-      "scenario": "stealth",
+      "volDiverge": false,
+      "scenario": "accumulate",
       "days": [
         {
           "date": "20261222",
-          "close": 2890,
+          "close": 2865,
           "foreign": 42679,
           "inst": 1,
           "retail": -42680
@@ -5226,9 +5226,9 @@
     "454910": {
       "code": "454910",
       "name": "두산로보틱스",
-      "price": 56700,
-      "chg": -2.41,
-      "vol": 217221,
+      "price": 58000,
+      "chg": 1.58,
+      "vol": 167932,
       "foreignRatio": 3.94,
       "themes": [
         "로봇"
@@ -5237,14 +5237,14 @@
       "sumI": 172305,
       "sumR": 196873,
       "cmf": -0.51,
-      "vwapGap": 0.0,
+      "vwapGap": 0.7,
       "adTrend": "down",
-      "volDiverge": false,
-      "scenario": "exit",
+      "volDiverge": true,
+      "scenario": "distribute",
       "days": [
         {
           "date": "20261222",
-          "close": 56700,
+          "close": 57100,
           "foreign": 17356,
           "inst": -59444,
           "retail": 41048
@@ -5296,9 +5296,9 @@
     "270660": {
       "code": "270660",
       "name": "에브리봇",
-      "price": 11520,
-      "chg": -3.11,
-      "vol": 51133,
+      "price": 11370,
+      "chg": -1.64,
+      "vol": 39970,
       "foreignRatio": 1.23,
       "themes": [
         "로봇"
@@ -5307,14 +5307,14 @@
       "sumI": -164039,
       "sumR": 141421,
       "cmf": -0.5,
-      "vwapGap": -7.2,
+      "vwapGap": -6.9,
       "adTrend": "down",
       "volDiverge": false,
       "scenario": "exit",
       "days": [
         {
           "date": "20261222",
-          "close": 11520,
+          "close": 11560,
           "foreign": -16163,
           "inst": 106,
           "retail": 16057
@@ -5369,42 +5369,42 @@
       "label": "전력·에너지",
       "emoji": "⚡",
       "flow": 833258,
-      "chg": -2.64,
+      "chg": 0.3,
       "count": 6
     },
     "HBM반도체": {
       "label": "반도체·HBM",
       "emoji": "🔧",
       "flow": -15861965,
-      "chg": -6.03,
+      "chg": -0.31,
       "count": 5
     },
     "조선": {
       "label": "조선",
       "emoji": "🚢",
       "flow": 1672510,
-      "chg": -0.12,
+      "chg": 1.39,
       "count": 5
     },
     "2차전지": {
       "label": "2차전지",
       "emoji": "🔋",
       "flow": 2296945,
-      "chg": -1.88,
+      "chg": 0.3,
       "count": 5
     },
     "방산": {
       "label": "방산",
       "emoji": "🛡️",
       "flow": 1082411,
-      "chg": 3.18,
+      "chg": 2.33,
       "count": 4
     },
     "로봇": {
       "label": "피지컬AI·로봇",
       "emoji": "🤖",
       "flow": -710875,
-      "chg": -3.71,
+      "chg": -0.3,
       "count": 4
     }
   }
